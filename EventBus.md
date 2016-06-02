@@ -49,3 +49,8 @@ post(Object object)就是发布信息人，而@Subscribe则是订阅者，接受
 
 
 
+# 源码解析
+
+
+[EventBus 3.0 源码分析](http://www.jianshu.com/p/f057c460c77e)  |  作者  [Skykai521](https://github.com/Skykai521)
+
