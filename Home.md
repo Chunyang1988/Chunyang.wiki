@@ -9,5 +9,7 @@
 
 [EventBus](https://github.com/Chunyang1988cn/Chunyang/wiki/EventBus)
 
+[RxJava](https://github.com/Chunyang1988cn/Chunyang/wiki/RxJava)
+
 
 
