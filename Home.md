@@ -9,7 +9,10 @@
 
 [RxBus](https://github.com/Chunyang1988cn/Chunyang/wiki/RxBus)
 
+[SQLBrite](https://github.com/Chunyang1988/Chunyang/wiki/sqlbrite)
+
 [EventBus](https://github.com/Chunyang1988cn/Chunyang/wiki/EventBus)
+
 
 
 
